@@ -4,8 +4,8 @@
 class Islands < Formula
   desc "Light-weight C++23 application framework hosting content as cartridges"
   homepage "https://github.com/ian-miller-gz/islands"
-  url "https://github.com/ian-miller-gz/islands-installer/releases/download/1.0.0/islands-installer-1.0.0.tar.gz"
-  sha256 "82dc62a2f674934eaa921bcef6a89f398c7ac4a40cf2987d6b0ab96e7adcbe83"
+  url "https://github.com/ian-miller-gz/islands-installer/releases/download/1.0.1/islands-installer-1.0.1.tar.gz"
+  sha256 "5adfb84e5f9d18dba73be4784b7f17e75d7517d19afd59799cf89a6f8b5dcb5c"
   license "AGPL-3.0-or-later"
 
   depends_on :linux
@@ -32,6 +32,6 @@ class Islands < Formula
   end
 
   test do
-    assert_equal "1.0.0", shell_output("#{bin}/islands-installer version").strip
+    assert_equal "1.0.1", shell_output("#{bin}/islands-installer version").strip
   end
 end
