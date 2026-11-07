@@ -1,29 +1,26 @@
 {
-    "version": "0.4.8",
+    "version": "1.0.0",
     "description": "Light-weight C++23 application framework hosting content as cartridges",
     "homepage": "https://github.com/ian-miller-gz/islands",
     "license": "AGPL-3.0-or-later",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/ian-miller-gz/islands-packages/releases/download/0.4.8/islands-0.4.8-windows-x64.zip",
-            "hash": "10f28bce97be3a50c26d65dc970b2877483adc559a4e38a4c1cf778124df5326"
-        }
-    },
-    "extract_dir": "islands",
+    "url": "https://github.com/ian-miller-gz/islands-installer/releases/download/1.0.0/islands-installer-1.0.0.tar.gz",
+    "hash": "82dc62a2f674934eaa921bcef6a89f398c7ac4a40cf2987d6b0ab96e7adcbe83",
+    "extract_dir": "islands-installer-1.0.0",
     "bin": [
         [
-            "build\\islands.exe",
+            "islands.cmd",
             "islands"
+        ],
+        [
+            "islands-installer.cmd",
+            "islands-installer"
         ]
     ],
     "checkver": {
-        "github": "https://github.com/ian-miller-gz/islands-packages"
+        "github": "https://github.com/ian-miller-gz/islands-installer"
     },
     "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/ian-miller-gz/islands-packages/releases/download/0.4.8/islands-0.4.8-windows-x64.zip"
-            }
-        }
+        "url": "https://github.com/ian-miller-gz/islands-installer/releases/download/1.0.0/islands-installer-1.0.0.tar.gz",
+        "extract_dir": "islands-installer-1.0.0"
     }
 }

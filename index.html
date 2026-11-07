@@ -6,20 +6,33 @@
 <style>body{font-family:sans-serif;max-width:52em;margin:3em auto;padding:0 1em}pre{background:#f4f4f4;padding:1em;overflow:auto}</style>
 </head>
 <body>
-<h1>Islands apt</h1>
+<h1>Islands</h1>
+<p>Every channel installs the Islands installer. The <code>islands</code> command lays the engine and its launcher from the stable line at first run; the launcher offers each update on start. <code>islands-installer check</code>, <code>update</code>, <code>rollback</code> and <code>--channel latest</code> drive it by hand.</p>
+<h2>apt</h2>
 <pre>sudo curl -fsSL https://ian-miller-gz.github.io/islands-packages/islands.gpg -o /usr/share/keyrings/islands.gpg
 echo "deb [signed-by=/usr/share/keyrings/islands.gpg arch=amd64] https://ian-miller-gz.github.io/islands-packages/apt stable main" | sudo tee /etc/apt/sources.list.d/islands.list
 sudo apt update
-sudo apt install islands</pre>
-<h1>Islands pacman</h1>
+sudo apt install islands
+islands</pre>
+<h2>pacman</h2>
 <pre>curl -fsSL https://ian-miller-gz.github.io/islands-packages/islands.gpg -o /tmp/islands.gpg
 sudo pacman-key --add /tmp/islands.gpg
 sudo pacman-key --lsign-key CA2AC1FB65D6629F
 printf '[islands]\nSigLevel = Required DatabaseOptional\nServer = https://ian-miller-gz.github.io/islands-packages/pacman\n' | sudo tee -a /etc/pacman.conf
-sudo pacman -Sy islands</pre>
-<h1>Islands brew</h1>
+sudo pacman -Sy islands
+islands</pre>
+<h2>brew</h2>
 <pre>brew tap ian-miller-gz/islands https://github.com/ian-miller-gz/islands-packages
 brew trust ian-miller-gz/islands
-brew install islands</pre>
+brew install islands
+islands</pre>
+<h2>scoop</h2>
+<pre>scoop bucket add islands https://github.com/ian-miller-gz/islands-packages
+scoop install islands
+islands</pre>
+<h2>the installer alone</h2>
+<pre>curl -fsSL https://github.com/ian-miller-gz/islands-installer/releases/latest/download/install.sh | sh</pre>
+<pre>irm https://github.com/ian-miller-gz/islands-installer/releases/latest/download/install.ps1 -OutFile install.ps1
+powershell -ExecutionPolicy Bypass -File .\install.ps1</pre>
 </body>
 </html>
