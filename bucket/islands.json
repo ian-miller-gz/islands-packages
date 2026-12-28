@@ -1,11 +1,11 @@
 {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "description": "Light-weight C++23 application framework hosting content as cartridges",
     "homepage": "https://github.com/ian-miller-gz/islands",
     "license": "AGPL-3.0-or-later",
-    "url": "https://github.com/ian-miller-gz/islands-installer/releases/download/1.0.3/islands-installer-1.0.3.tar.gz",
-    "hash": "6b2dd17f409fe0a8d0e36c6962d0c50aafbb7b229aad1cd5f7b1f577ecaeb4b7",
-    "extract_dir": "islands-installer-1.0.3",
+    "url": "https://github.com/ian-miller-gz/islands-installer/releases/download/1.0.4/islands-installer-1.0.4.tar.gz",
+    "hash": "d54e91f997d25939ea672e671f81b9bed65ba1f47b0dbdaf9de325f9253dc47b",
+    "extract_dir": "islands-installer-1.0.4",
     "bin": [
         [
             "islands.cmd",
@@ -20,7 +20,7 @@
         "github": "https://github.com/ian-miller-gz/islands-installer"
     },
     "autoupdate": {
-        "url": "https://github.com/ian-miller-gz/islands-installer/releases/download/1.0.3/islands-installer-1.0.3.tar.gz",
-        "extract_dir": "islands-installer-1.0.3"
+        "url": "https://github.com/ian-miller-gz/islands-installer/releases/download/1.0.4/islands-installer-1.0.4.tar.gz",
+        "extract_dir": "islands-installer-1.0.4"
     }
 }
