@@ -1,6 +1,6 @@
-signature: oGrYOAQ+HPkF0FYUIoyWq9vNuBGKcdSbZxGvUzQKLzn75M1txtH0yYRv3kU2YrC6WjIX7zMXBa9OCA8rfMzGsN+kLJKhWqvIpIgHNn69zErxeEjT5onOfIpjm8wEkFdvauD+8lRSH/pvdE0TLy/p+ITt8FP7pXGfGCpqCTo3/AqD7gIUSaOsOXwV6qb90COmBazuC2AnQDD4kvN/+1q/kYA+XZHRVGH1ePgATD6bUi+txgF9jFBymK44VV7hpEJ2Qxqm+kr5mcFCvknLUg9fmglJgTWD02z+wtc8Ky+pGAUyiKAhrdBLcDYrt+zQjSIYF5cgWHJ8dLtR/Pu9X1pKmqL9Eyj+N54VuU0CKadnmXFjHfTaK3bTX18u7vAik1vWdnkQEoCq0THgC6xbVX4I9MRu5qeuwrEcticpJ+RzOj2BGKeLzLAd91s4xRcpi6TsSUDhGUA9Oodu7Djd48rMGd7ilOCz6ni1ArpsPUdFpxi3p7US4jsj263Om9uEBvFh
-serial: 2
-date: 2026-12-29 22:19
+signature: GMEjcn17mOV2wUtDPhmMgWYkUvKsKq+vzzDb8TLDqfF1MSWfOYySHBmTsZo+THOXVccx5omEX+6M+GfTo/fmkVfYejEqPZJc7n6wz1OPQAY7qIV910A3h3t3EF2uhFipI9jBjG7w2aa/T/fMV+q5RUWrLgrkTt2HZf+lK5TJYRD1cYqNRTFPH5N4NL09kgF/gad+ztrHYX03XJdNYfzo1gwdJjKfGiks4581bwpE+79Fpr/UFlnz0c3/FoMmcdTkBaYjwsb4W/1fYCg3JNdOE3BoPqEyhRgWv9rPrDU5VG0Xg4vGMZ9toX42rsb0RZYRVqi5KnMyQ2U04YCo4TKvQerRkCgTV0eNUfwx/BlJrVR5CPA1tCphyNGf5D31YhsDsyjEXqIbXqz2eLXJglstbgf4U4ReVm/wMtYAQl5vizhE+VwXdRac5MbIEEFz1P5PQq/ql1TQnMvW6MKwiv+ViHHe3JASjA1xeSwcHGF6BNRhB2uRbyCEgst+3K8MIhye
+serial: 3
+date: 2026-12-31 09:21
 from: https://github.com/ian-miller-gz/
 islands-goop/latest: 0.1.4
 islands-goop/stable: 0.1.4
@@ -8,7 +8,7 @@ islands-imaginarius/latest: 0.1.3
 islands-imaginarius/stable: 0.1.3
 islands-launcher/latest: 0.2.21
 islands-launcher/stable: 0.2.21
-islands-packages/latest: 0.4.33
+islands-packages/latest: 0.4.34
 islands-packages/stable: 0.4.33
 islands-pixels/latest: 0.2.2
 islands-pixels/stable: 0.2.2
@@ -40,6 +40,9 @@ islands-imaginarius/0.1.1/name: Imaginarius
 islands-imaginarius/0.1.1/needs: 0.4.27
 islands-launcher/0.2.21/commit: 11821fdad65f8fa99c9455de437349dcb870c41c
 islands-launcher/0.2.20/commit: 69d824b88262f0da034ae0e8f6abd818e2d710cf
+islands-packages/0.4.34/commit: 3122080ce9e64ef3fd0f5d0690ab0e5d35ba8848
+islands-packages/0.4.34/islands-0.4.34-linux-x64.tar.gz: d8f235f79c888382a54dc1507ccff63686a025199c52f02ac46d9e6d55b401a6
+islands-packages/0.4.34/islands-0.4.34-windows-x64.zip: 2f26bbf5c6e0660afc8ebfd9bcf9f322a742eca4a78710d8b34deb9c4ce279ef
 islands-packages/0.4.33/commit: 75cd95d786aab68976dc82b5a159734c9655ed9f
 islands-packages/0.4.33/islands-0.4.33-linux-x64.tar.gz: 466eb4f0ae00cd20ddfd0ec42d9471c2c85760b0d5b713f879889fb3a952f1ca
 islands-packages/0.4.33/islands-0.4.33-windows-x64.zip: e309e2495737a1cf30927e1174e997938d7a9dc4c8a82630f6c1fcdba83c00b9
